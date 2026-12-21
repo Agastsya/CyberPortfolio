@@ -1,0 +1,12 @@
+{
+  "name": "cyberportfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SOC QUEST — Agastsya Joshi's 16-bit pixel-art security portfolio (single static index.html)",
+  "scripts": {
+    "start": "serve . -l 3000"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}

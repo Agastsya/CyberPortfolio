@@ -8,6 +8,7 @@
 <meta name="theme-color" content="#1b1b2e">
 <meta property="og:title" content="Agastsya Joshi — Cyber Security Analyst · Penetration Testing">
 <meta property="og:description" content="Boot AGASTSYA OS. A 16-bit penetration testing adventure.">
+<meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
@@ -468,7 +469,7 @@ kbd{font-family:var(--disp);font-size:8px;background:#fff;border:3px solid var(-
 <article id="printResume">
   <h1>AGASTSYA JOSHI</h1>
   <div class="hl">Penetration Tester | Red Teamer | Web, API &amp; Cloud Security</div>
-  <div class="ct">agastsya007@gmail.com &nbsp;•&nbsp; linkedin.com/in/agastsya &nbsp;•&nbsp; github.com/Agastsya &nbsp;•&nbsp; agastsya.dev &nbsp;•&nbsp; India</div>
+  <div class="ct">agastsya007@gmail.com &nbsp;•&nbsp; linkedin.com/in/agastsya &nbsp;•&nbsp; github.com/Agastsya &nbsp;•&nbsp; agastsya.com &nbsp;•&nbsp; India</div>
 
   <h2>PROFESSIONAL SUMMARY</h2>
   <p>Offensive security professional and penetration tester who has discovered and exploited critical vulnerabilities, including remote code execution (RCE), SQL injection, IDOR, and SSRF, in the web applications and APIs of major organisations, and has uncovered misconfigured AWS S3 buckets during cloud security assessments. Experienced across the full engagement lifecycle: reconnaissance, manual exploitation, PoC development, and reporting. Proficient with Burp Suite, Nmap, FFUF, Naabu, and Wireshark, with Python and Bash automation. CompTIA Security+ certified, 4x national hackathon champion (all 1st rank), and active on TryHackMe and Hack The Box.</p>
@@ -509,6 +510,7 @@ kbd{font-family:var(--disp);font-size:8px;background:#fff;border:3px solid var(-
   <h2>CERTIFICATIONS &amp; ACHIEVEMENTS</h2>
   <ul>
     <li>CompTIA Security+</li>
+    <li>Microsoft SC-900: Security, Compliance, and Identity Fundamentals</li>
     <li>4x National Hackathon Champion: Microsoft Hackmania, IIIT Delhi, Plaksha University, PCTE (all 2025, 1st Rank)</li>
   </ul>
 
@@ -662,7 +664,8 @@ kbd{font-family:var(--disp);font-size:8px;background:#fff;border:3px solid var(-
     mail:'mailto:agastsya007@gmail.com',
     li:'https://www.linkedin.com/in/agastsya',
     gh:'https://github.com/Agastsya',
-    web:'https://agastsya.dev'
+    web:'https://agastsya.com',
+    md:'https://medium.com/@agastsya007'
   };
   var PROJECTS=[
     {name:'SCAMURAI',sub:'Security Assessment Platform',pal:'bugR',badge:'★ 1ST RANK · MICROSOFT HACKMANIA',bc:'gold',hp:0,hpc:'#ff5a3c',hpl:'BOSS DEFEATED',
@@ -761,8 +764,9 @@ kbd{font-family:var(--disp);font-size:8px;background:#fff;border:3px solid var(-
     trophies:{title:'TROPHIES — CERTS & AWARDS',label:'TROPHIES',icon:['trophy','trophy'],w:700,h:600,status:'4/4 TROPHIES · ALL 1ST RANK',
       html:function(){
         var wins=[['MICROSOFT HACKMANIA','trophy'],['IIIT DELHI','medal'],['PLAKSHA UNIVERSITY','rosette'],['PCTE','star']];
-        return '<h2>▸ BADGE</h2>'+
+        return '<h2>▸ BADGES</h2>'+
           '<div class="cert"><div class="ci" data-spr="shield|shield"></div><div><div class="code">COMPTIA SECURITY+</div><p style="margin-bottom:8px">Industry-standard certification across threats, attacks, vulnerabilities, architecture and operations.</p><span class="chip ok">✓ CERTIFIED</span></div></div>'+
+          '<div class="cert"><div class="ci" data-spr="shield|shield"></div><div><div class="code">MICROSOFT SC-900</div><p style="margin-bottom:8px">Security, Compliance &amp; Identity Fundamentals — Microsoft Entra, Defender and Purview.</p><span class="chip ok">✓ CERTIFIED</span></div></div>'+
           '<h2>▸ 4× NATIONAL HACKATHON CHAMPION</h2><p>Four national hackathons in 2025 — <b>1st rank in every single one</b>. Scamurai took the win at Microsoft Hackmania.</p>'+
           '<div class="tgrid">'+wins.map(function(w){ return '<div class="tcard"><div class="ti" data-spr="'+w[1]+'|'+w[1]+'"></div><div class="t">'+w[0]+'</div><div class="s">1ST RANK · 2025</div></div>'; }).join('')+'</div>'+
           '<h2>▸ TRAINING GROUNDS</h2><p>Active on <b>TryHackMe</b> and <b>Hack The Box</b> — keeping exploitation skills sharp between engagements.</p>'+chips(['TryHackMe · active','Hack The Box · active'],'gold');
@@ -785,12 +789,14 @@ kbd{font-family:var(--disp);font-size:8px;background:#fff;border:3px solid var(-
           '<a class="gbtn" href="'+LINKS.mail+'">✉ EMAIL</a>'+
           '<a class="gbtn alt" href="'+LINKS.li+'" target="_blank" rel="noopener">in LINKEDIN</a>'+
           '<a class="gbtn t2" href="'+LINKS.gh+'" target="_blank" rel="noopener">◐ GITHUB</a>'+
-          '<a class="gbtn t3" href="'+LINKS.web+'" target="_blank" rel="noopener">◈ AGASTSYA.DEV</a>'+
+          '<a class="gbtn t3" href="'+LINKS.web+'" target="_blank" rel="noopener">◈ AGASTSYA.COM</a>'+
+          '<a class="gbtn alt" href="'+LINKS.md+'" target="_blank" rel="noopener">✎ MEDIUM</a>'+
         '</div>'+
         '<div class="facts">'+
           '<div class="row"><span class="k8">EMAIL</span><span class="v">agastsya007@gmail.com</span></div>'+
           '<div class="row"><span class="k8">LINKEDIN</span><span class="v">linkedin.com/in/agastsya</span></div>'+
           '<div class="row"><span class="k8">GITHUB</span><span class="v">github.com/Agastsya</span></div>'+
+          '<div class="row"><span class="k8">MEDIUM</span><span class="v">medium.com/@agastsya007</span></div>'+
           '<div class="row"><span class="k8">BASE</span><span class="v">India</span></div>'+
         '</div>'+
         '<button class="gbtn red" data-open="resume">⎙ OPEN RÉSUMÉ</button>';
@@ -931,7 +937,7 @@ kbd{font-family:var(--disp);font-size:8px;background:#fff;border:3px solid var(-
     function print(t,cls){ String(t).split('\n').forEach(function(l){ var d=document.createElement('div'); if(cls) d.className=cls; d.textContent=l; out.appendChild(d); }); body.scrollTop=body.scrollHeight; }
     var FILES={'about.exe':'about','quests.log':'quests','bosses/':'bosses','inventory.dat':'skills','trophies/':'trophies','school.txt':'school','resume.txt':'resume','contact.eml':'contact','help.md':'help'};
     var CMDS={
-      help:function(){ print('available commands:','y'); print('  whoami        who is this?\n  ls            list files\n  cat <file>    read a file  (try: cat resume.txt)\n  open <app>    open a window (about, quests, bosses, skills,\n                trophies, school, resume, contact, help)\n  skills        dump the inventory\n  nmap <host>   scan a host  (try: nmap agastsya.dev)\n  contact       how to reach me\n  play [1-5]    launch SUPER AGASTSYA (optionally at a world)\n  sudo hire-me  you know you want to\n  history · date · echo · clear · exit'); },
+      help:function(){ print('available commands:','y'); print('  whoami        who is this?\n  ls            list files\n  cat <file>    read a file  (try: cat resume.txt)\n  open <app>    open a window (about, quests, bosses, skills,\n                trophies, school, resume, contact, help)\n  skills        dump the inventory\n  nmap <host>   scan a host  (try: nmap agastsya.com)\n  contact       how to reach me\n  play [1-5]    launch SUPER AGASTSYA (optionally at a world)\n  sudo hire-me  you know you want to\n  history · date · echo · clear · exit'); },
       whoami:function(){ print('agastsya joshi','c'); print('penetration tester | red teamer | web, api & cloud security\ncyber security analyst · india · comptia security+'); },
       ls:function(){ print(Object.keys(FILES).join('   '),'c'); },
       cat:function(a){
@@ -946,7 +952,7 @@ kbd{font-family:var(--disp);font-size:8px;background:#fff;border:3px solid var(-
         if(APPS[n]){ print('launching '+n+'…','m'); openApp(n); } else print('open: unknown app "'+(a[0]||'')+'" — try: open about','r'); },
       skills:function(){ Object.keys(SKILLS).forEach(function(k){ print('['+SKILLS[k].n+']','y'); print('  '+SKILLS[k].items.join(' · ')); }); },
       nmap:function(a){
-        var host=(a.join(' ')||'agastsya.dev').replace(/[^\w.\-]/g,'').slice(0,40)||'agastsya.dev';
+        var host=(a.join(' ')||'agastsya.com').replace(/[^\w.\-]/g,'').slice(0,40)||'agastsya.com';
         print('Starting Nmap 7.95 ( https://nmap.org )','m');
         print('Nmap scan report for '+host+'\nHost is up (0.0013s latency).');
         print('PORT      STATE  SERVICE    VERSION','y');
@@ -954,7 +960,7 @@ kbd{font-family:var(--disp);font-size:8px;background:#fff;border:3px solid var(-
         print('Service Info: OS: Kali Linux; Role: penetration tester','c');
         print('Nmap done: 1 IP address (1 host up) scanned in 0.42 seconds','m');
       },
-      contact:function(){ print('email     agastsya007@gmail.com\nlinkedin  linkedin.com/in/agastsya\ngithub    github.com/Agastsya\nweb       agastsya.dev','c'); },
+      contact:function(){ print('email     agastsya007@gmail.com\nlinkedin  linkedin.com/in/agastsya\ngithub    github.com/Agastsya\nmedium    medium.com/@agastsya007\nweb       agastsya.com','c'); },
       sudo:function(a){
         if((a[0]||'')==='hire-me'){ print('[sudo] password for recruiter: ********','m'); print('access granted. privilege escalated to: interview','y'); setTimeout(function(){ openApp('contact'); },500); return; }
         if((a[0]||'')==='rm'){ print('nice try. this incident has been logged and reported.','r'); return; }
